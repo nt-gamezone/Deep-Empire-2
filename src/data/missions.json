@@ -1,0 +1,19 @@
+[
+  {"id": "t1", "category": "Tutorial", "title": "Build 3 Houses (you start with 2)", "type": "build", "count": 3, "reward": {"gold": 100}, "target": "house"},
+  {"id": "t2", "category": "Tutorial", "title": "Build a Lumber Mill beside a forest", "type": "build", "count": 1, "reward": {"wood": 150}, "target": "lumber"},
+  {"id": "t3", "category": "Tutorial", "title": "Build a Mine on the hills", "type": "build", "count": 1, "reward": {"stone": 150}, "target": "mine"},
+  {"id": "t4", "category": "Tutorial", "title": "Build a Research Center", "type": "build", "count": 1, "reward": {"research": 30}, "target": "research"},
+  {"id": "t5", "category": "Tutorial", "title": "Complete your first research", "type": "research", "count": 1, "reward": {"gold": 200, "research": 20}},
+  {"id": "e1", "category": "Economy", "title": "Reach 60 citizens", "type": "pop", "count": 60, "reward": {"gold": 250, "food": 150}},
+  {"id": "e2", "category": "Economy", "title": "Build a Market", "type": "build", "count": 1, "reward": {"gold": 200}, "target": "market"},
+  {"id": "e3", "category": "Economy", "title": "Stock 150 steel", "type": "resource", "count": 150, "reward": {"gold": 300, "oil": 60}, "target": "steel"},
+  {"id": "e4", "category": "Economy", "title": "Reach 150 citizens", "type": "pop", "count": 150, "reward": {"gold": 800, "steel": 100}},
+  {"id": "m1", "category": "Military", "title": "Build a Military Base", "type": "build", "count": 1, "reward": {"food": 150}, "target": "base"},
+  {"id": "m2", "category": "Military", "title": "Train 5 ground units", "type": "train", "count": 5, "reward": {"gold": 200, "steel": 30}, "target": "land"},
+  {"id": "m3", "category": "Military", "title": "Launch 3 ships", "type": "train", "count": 3, "reward": {"steel": 80, "oil": 50}, "target": "sea"},
+  {"id": "m4", "category": "Military", "title": "Build 2 aircraft", "type": "train", "count": 2, "reward": {"oil": 100, "gold": 250}, "target": "air"},
+  {"id": "m5", "category": "Military", "title": "Destroy 10 enemy targets", "type": "kill", "count": 10, "reward": {"gold": 600, "steel": 100}},
+  {"id": "x1", "category": "Expansion", "title": "Discover 3 foreign islands", "type": "discover", "count": 3, "reward": {"gold": 200, "research": 30}},
+  {"id": "c1", "category": "Conquest", "title": "Own 2 islands", "type": "islands", "count": 2, "reward": {"gold": 600, "wood": 300, "stone": 300}},
+  {"id": "c2", "category": "Conquest", "title": "Own 4 islands", "type": "islands", "count": 4, "reward": {"gold": 1500, "steel": 250, "oil": 200}}
+]

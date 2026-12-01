@@ -1,0 +1,20 @@
+[
+  {"id": "agriculture", "name": "Crop Rotation", "category": "Economy", "desc": "Food output +25%.", "cost": {"research": 30, "gold": 80}, "time": 15, "requires": [], "mods": {"food": 0.25}},
+  {"id": "industry", "name": "Industrial Methods", "category": "Economy", "desc": "All production +15%.", "cost": {"research": 90, "gold": 250}, "time": 30, "requires": ["agriculture"], "mods": {"production": 0.15}},
+  {"id": "urban", "name": "Urban Planning", "category": "Construction", "desc": "Unlocks Residential Districts.", "cost": {"research": 35, "gold": 100}, "time": 15, "requires": [], "mods": {}},
+  {"id": "engineering", "name": "Engineering", "category": "Construction", "desc": "Build 30% faster; buildings reach level 3.", "cost": {"research": 60, "gold": 180}, "time": 25, "requires": ["urban"], "mods": {"buildSpeed": 0.3, "maxLevel": 1}},
+  {"id": "megaprojects", "name": "Megaprojects", "category": "Construction", "desc": "Buildings reach level 4.", "cost": {"research": 150, "gold": 500}, "time": 45, "requires": ["engineering"], "mods": {"maxLevel": 1}},
+  {"id": "mechanized", "name": "Mechanized Forces", "category": "Army", "desc": "Unlocks Armored Vehicles.", "cost": {"research": 40, "gold": 150}, "time": 20, "requires": [], "mods": {}},
+  {"id": "armor", "name": "Heavy Armor", "category": "Army", "desc": "Unlocks Tanks and Artillery.", "cost": {"research": 90, "gold": 300}, "time": 35, "requires": ["mechanized"], "mods": {}},
+  {"id": "tactics", "name": "Combined Tactics", "category": "Army", "desc": "Ground units +20% attack.", "cost": {"research": 120, "gold": 350}, "time": 35, "requires": ["armor"], "mods": {"landAttack": 0.2}},
+  {"id": "naval_eng", "name": "Naval Engineering", "category": "Navy", "desc": "Unlocks the Shipyard, Frigates and Destroyers.", "cost": {"research": 45, "gold": 160}, "time": 20, "requires": [], "mods": {}},
+  {"id": "submarines", "name": "Submarine Warfare", "category": "Navy", "desc": "Unlocks Submarines.", "cost": {"research": 90, "gold": 300}, "time": 30, "requires": ["naval_eng"], "mods": {}},
+  {"id": "carriers", "name": "Carrier Doctrine", "category": "Navy", "desc": "Unlocks Aircraft Carriers.", "cost": {"research": 170, "gold": 600}, "time": 50, "requires": ["submarines", "aviation"], "mods": {}},
+  {"id": "aviation", "name": "Aviation", "category": "Air Force", "desc": "Unlocks the Airport, Recon Aircraft and Fighters.", "cost": {"research": 60, "gold": 220}, "time": 25, "requires": [], "mods": {}},
+  {"id": "bombers", "name": "Strategic Bombing", "category": "Air Force", "desc": "Unlocks Bombers.", "cost": {"research": 100, "gold": 350}, "time": 35, "requires": ["aviation"], "mods": {}},
+  {"id": "airlift", "name": "Air Transport", "category": "Logistics", "desc": "Unlocks Transport Aircraft.", "cost": {"research": 70, "gold": 220}, "time": 25, "requires": ["aviation"], "mods": {}},
+  {"id": "logistics", "name": "Supply Chains", "category": "Logistics", "desc": "Storage +40%, unit upkeep -20%.", "cost": {"research": 70, "gold": 200}, "time": 25, "requires": ["urban"], "mods": {"storage": 0.4, "upkeep": -0.2}},
+  {"id": "maintenance", "name": "Field Maintenance", "category": "Logistics", "desc": "Unit repair and aircraft endurance +50%.", "cost": {"research": 80, "gold": 250}, "time": 30, "requires": ["logistics"], "mods": {"repair": 0.5, "fuel": 0.5}},
+  {"id": "fortify", "name": "Fortifications", "category": "Defense", "desc": "Unlocks Coastal Batteries.", "cost": {"research": 70, "gold": 220}, "time": 25, "requires": [], "mods": {}},
+  {"id": "hardening", "name": "Hardened Structures", "category": "Defense", "desc": "Buildings take 25% less damage.", "cost": {"research": 110, "gold": 350}, "time": 35, "requires": ["fortify"], "mods": {"armor": 0.25}}
+]

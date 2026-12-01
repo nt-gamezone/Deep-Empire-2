@@ -1,0 +1,20 @@
+{
+  "name": "deep-empire",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first 3D island empire-building and strategy game (TypeScript + WebGL 2).",
+  "scripts": {
+    "dev": "node scripts/build.mjs --serve",
+    "check": "tsc --noEmit -p .",
+    "test": "node scripts/test.mjs",
+    "build": "node scripts/build.mjs",
+    "verify": "npm run check && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "0.28.2",
+    "typescript": "6.0.3"
+  },
+  "engines": { "node": ">=20" }
+}
